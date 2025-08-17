@@ -1,0 +1,652 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elyx • Rohan Patel - Health Journey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        'health': {
+                            'primary': '#3B82F6',
+                            'primary-dark': '#1E40AF',
+                            'secondary': '#10B981',
+                            'secondary-dark': '#059669',
+                            'accent': '#F59E0B',
+                            'warning': '#EF4444',
+                            'caution': '#EAB308',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- @COMPONENT: Layout -->
+    <div class="min-h-screen bg-gray-50">
+        <!-- Header -->
+        <!-- @COMPONENT: Header -->
+        <header class="bg-white shadow-sm border-b border-gray-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <div class="flex items-center space-x-8">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 bg-health-primary rounded-lg flex items-center justify-center">
+                                <i class="fas fa-heartbeat text-white text-sm"></i>
+                            </div>
+                            <h1 class="text-xl font-semibold text-gray-900">Elyx • <span data-bind="member.name">Rohan Patel</span></h1>
+                        </div>
+                        <nav class="hidden md:flex space-x-8">
+                            <a href="#dashboard" class="text-health-primary border-b-2 border-health-primary px-1 pb-4 text-sm font-medium">Dashboard</a>
+                            <a href="#timeline" class="text-gray-500 hover:text-gray-700 px-1 pb-4 text-sm font-medium transition-colors">Timeline</a>
+                            <a href="#decisions" class="text-gray-500 hover:text-gray-700 px-1 pb-4 text-sm font-medium transition-colors">Decisions</a>
+                        </nav>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <!-- AI Status Indicator -->
+                        <!-- @STATE: aiStatus: 'loading' | 'ready' | 'error' = 'loading' -->
+                        <div class="flex items-center space-x-2 px-3 py-1 bg-yellow-50 border border-yellow-200 rounded-full">
+                            <div class="w-2 h-2 bg-yellow-400 rounded-full animate-pulse"></div>
+                            <span class="text-xs text-yellow-700 font-medium">AI Loading</span>
+                        </div>
+                        <!-- AI Assistant Toggle -->
+                        <button data-event="click:toggleAIAssistant" class="p-2 text-gray-400 hover:text-health-primary hover:bg-gray-100 rounded-lg transition-colors">
+                            <i class="fas fa-robot text-lg"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- @END_COMPONENT: Header -->
+
+        <div class="flex">
+            <!-- Main Content -->
+            <main class="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <!-- Dashboard Page -->
+                <!-- @COMPONENT: Dashboard -->
+                <div id="dashboard-page" class="space-y-8">
+                    <!-- Profile Cards -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Profile Info Card -->
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-health-primary to-health-secondary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-user text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-semibold text-gray-900" data-bind="member.name">Rohan Patel</h3>
+                                    <p class="text-sm text-gray-500">Age <span data-bind="member.age">45</span></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Residence Card -->
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-health-secondary to-health-accent rounded-full flex items-center justify-center">
+                                    <i class="fas fa-map-marker-alt text-white text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-semibold text-gray-900" data-bind="member.residence">Singapore</h3>
+                                    <p class="text-sm text-gray-500">Residence</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Adherence Card with Ring -->
+                        <!-- @COMPONENT: KPIRing -->
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="relative w-12 h-12">
+                                    <svg class="w-12 h-12 transform -rotate-90" viewBox="0 0 36 36">
+                                        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+                                              fill="none" stroke="#E5E7EB" stroke-width="3"/>
+                                        <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" 
+                                              fill="none" stroke="#10B981" stroke-width="3" 
+                                              stroke-dasharray="87, 100" stroke-linecap="round"/>
+                                    </svg>
+                                    <div class="absolute inset-0 flex items-center justify-center">
+                                        <span class="text-xs font-semibold text-health-secondary" data-bind="adherence.percent">87%</span>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-semibold text-gray-900">Latest Adherence</h3>
+                                    <p class="text-sm text-gray-500">This month</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- @END_COMPONENT: KPIRing -->
+                    </div>
+
+                    <!-- Health Metrics Charts -->
+                    <!-- @COMPONENT: MetricCharts -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                        <div class="flex items-center justify-between mb-6">
+                            <h2 class="text-xl font-semibold text-gray-900">Health Metrics Trends</h2>
+                            <div class="flex space-x-2">
+                                <button class="px-3 py-1 text-xs font-medium text-health-primary bg-health-primary/10 rounded-full">3M</button>
+                                <button class="px-3 py-1 text-xs font-medium text-gray-500 hover:text-gray-700 rounded-full">6M</button>
+                                <button class="px-3 py-1 text-xs font-medium text-gray-500 hover:text-gray-700 rounded-full">1Y</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Chart Container -->
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                            <!-- HRV Chart -->
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm font-medium text-gray-700">HRV (ms)</h3>
+                                    <span class="text-sm text-health-secondary font-semibold" data-bind="metrics.hrv.current">42.3</span>
+                                </div>
+                                <div class="h-24 bg-gradient-to-r from-health-primary/10 to-health-primary/20 rounded-lg flex items-end justify-between px-2 pb-2">
+                                    <!-- Mock chart bars -->
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 60%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 45%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 70%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 55%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 80%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 65%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 75%"></div>
+                                    <div class="w-2 bg-health-primary rounded-t" style="height: 85%"></div>
+                                </div>
+                                <p class="text-xs text-gray-500">Trending up 12%</p>
+                            </div>
+
+                            <!-- Sleep Score Chart -->
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm font-medium text-gray-700">Sleep Score</h3>
+                                    <span class="text-sm text-health-secondary font-semibold" data-bind="metrics.sleep.current">78</span>
+                                </div>
+                                <div class="h-24 bg-gradient-to-r from-health-secondary/10 to-health-secondary/20 rounded-lg flex items-end justify-between px-2 pb-2">
+                                    <!-- Mock chart bars -->
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 70%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 65%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 75%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 80%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 85%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 78%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 82%"></div>
+                                    <div class="w-2 bg-health-secondary rounded-t" style="height: 88%"></div>
+                                </div>
+                                <p class="text-xs text-gray-500">Trending up 8%</p>
+                            </div>
+
+                            <!-- ApoB Chart -->
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm font-medium text-gray-700">ApoB (mg/dL)</h3>
+                                    <span class="text-sm text-health-accent font-semibold" data-bind="metrics.apoB.current">95</span>
+                                </div>
+                                <div class="h-24 bg-gradient-to-r from-health-accent/10 to-health-accent/20 rounded-lg flex items-end justify-between px-2 pb-2">
+                                    <!-- Mock chart bars -->
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 85%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 80%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 75%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 70%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 65%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 60%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 55%"></div>
+                                    <div class="w-2 bg-health-accent rounded-t" style="height: 50%"></div>
+                                </div>
+                                <p class="text-xs text-gray-500">Trending down 18%</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: MetricCharts -->
+
+                    <!-- Recent Activity -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                        <h2 class="text-xl font-semibold text-gray-900 mb-4">Recent Activity</h2>
+                        <div class="space-y-4">
+                            <!-- @MAP: recentMessages.map(message => ( -->
+                            <div class="flex items-start space-x-3 p-3 hover:bg-gray-50 rounded-lg transition-colors" data-mock="true">
+                                <div class="w-8 h-8 bg-health-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-user-md text-white text-xs"></i>
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-1">
+                                        <span class="text-sm font-medium text-gray-900">Dr. Warren</span>
+                                        <span class="text-xs text-gray-500">2 hours ago</span>
+                                    </div>
+                                    <p class="text-sm text-gray-600">Weekly check: HRV looking stable, continue current protocol.</p>
+                                    <div class="flex space-x-1 mt-2">
+                                        <span class="px-2 py-1 text-xs bg-blue-100 text-blue-700 rounded-full">Autonomic</span>
+                                        <span class="px-2 py-1 text-xs bg-green-100 text-green-700 rounded-full">Cardio</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- @END_MAP )) -->
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: Dashboard -->
+
+                <!-- Timeline Page (Hidden) -->
+                <!-- @COMPONENT: TimelinePage -->
+                <div id="timeline-page" class="space-y-6 hidden">
+                    <!-- Filters Bar -->
+                    <!-- @COMPONENT: FiltersBar -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                        <div class="space-y-4">
+                            <!-- Search and Reset -->
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <div class="flex-1">
+                                    <div class="relative">
+                                        <i class="fas fa-search absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                                        <input type="text" placeholder="Search messages..." 
+                                               class="w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-primary focus:border-transparent"
+                                               data-bind="filters.query" data-event="input:setQuery">
+                                    </div>
+                                </div>
+                                <button data-event="click:resetFilters" class="px-4 py-2 text-sm font-medium text-gray-600 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors">
+                                    <i class="fas fa-times mr-2"></i>Reset Filters
+                                </button>
+                            </div>
+
+                            <!-- Pillar Tags -->
+                            <div class="space-y-2">
+                                <label class="text-sm font-medium text-gray-700">Filter by Pillar</label>
+                                <div class="flex flex-wrap gap-2">
+                                    <!-- @MAP: availablePillars.map(pillar => ( -->
+                                    <button data-event="click:togglePillar" data-pillar="Autonomic" 
+                                            class="px-3 py-1 text-xs font-medium bg-blue-100 text-blue-700 border border-blue-200 rounded-full hover:bg-blue-200 transition-colors">
+                                        Autonomic <span class="ml-1">12</span>
+                                    </button>
+                                    <button data-event="click:togglePillar" data-pillar="Sleep" 
+                                            class="px-3 py-1 text-xs font-medium bg-purple-100 text-purple-700 border border-purple-200 rounded-full hover:bg-purple-200 transition-colors">
+                                        Sleep <span class="ml-1">8</span>
+                                    </button>
+                                    <button data-event="click:togglePillar" data-pillar="Nutrition" 
+                                            class="px-3 py-1 text-xs font-medium bg-green-100 text-green-700 border border-green-200 rounded-full hover:bg-green-200 transition-colors">
+                                        Nutrition <span class="ml-1">15</span>
+                                    </button>
+                                    <button data-event="click:togglePillar" data-pillar="Cardio" 
+                                            class="px-3 py-1 text-xs font-medium bg-red-100 text-red-700 border border-red-200 rounded-full hover:bg-red-200 transition-colors">
+                                        Cardio <span class="ml-1">10</span>
+                                    </button>
+                                    <button data-event="click:togglePillar" data-pillar="Metabolic" 
+                                            class="px-3 py-1 text-xs font-medium bg-yellow-100 text-yellow-700 border border-yellow-200 rounded-full hover:bg-yellow-200 transition-colors">
+                                        Metabolic <span class="ml-1">6</span>
+                                    </button>
+                                    <!-- @END_MAP )) -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: FiltersBar -->
+
+                    <!-- Date Range Bar -->
+                    <!-- @COMPONENT: DateRangeBar -->
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+                        <div class="space-y-4">
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <div class="flex-1">
+                                    <label class="text-sm font-medium text-gray-700 block mb-2">From Date</label>
+                                    <input type="text" placeholder="yyyy-mm-dd or dd-mm-yyyy" 
+                                           class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-primary focus:border-transparent"
+                                           data-bind="filters.dateFrom" data-event="input:setDateFrom">
+                                </div>
+                                <div class="flex-1">
+                                    <label class="text-sm font-medium text-gray-700 block mb-2">To Date</label>
+                                    <input type="text" placeholder="yyyy-mm-dd or dd-mm-yyyy" 
+                                           class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-primary focus:border-transparent"
+                                           data-bind="filters.dateTo" data-event="input:setDateTo">
+                                </div>
+                            </div>
+                            <div class="flex space-x-2">
+                                <button data-event="click:setDateRange" data-range="all" class="px-3 py-1 text-xs font-medium text-gray-600 bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">All</button>
+                                <button data-event="click:setDateRange" data-range="30d" class="px-3 py-1 text-xs font-medium text-health-primary bg-health-primary/10 hover:bg-health-primary/20 rounded-full transition-colors">30d</button>
+                                <button data-event="click:setDateRange" data-range="90d" class="px-3 py-1 text-xs font-medium text-gray-600 bg-gray-100 hover:bg-gray-200 rounded-full transition-colors">90d</button>
+                            </div>
+                            <div class="text-xs text-gray-500">
+                                Data window: <span data-bind="dataWindow.start">2025-08-01</span> → <span data-bind="dataWindow.end">2026-03-31</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: DateRangeBar -->
+
+                    <!-- Results Summary -->
+                    <div class="flex items-center justify-between">
+                        <p class="text-sm text-gray-600">
+                            Showing <span class="font-semibold text-gray-900" data-bind="filteredMessages.length">42</span> message(s)
+                        </p>
+                        <button data-event="click:summarizeFiltered" class="px-4 py-2 text-sm font-medium text-health-primary bg-health-primary/10 hover:bg-health-primary/20 rounded-lg transition-colors">
+                            <i class="fas fa-magic mr-2"></i>Summarize Current Filters
+                        </button>
+                    </div>
+
+                    <!-- Timeline Messages -->
+                    <!-- @COMPONENT: Timeline -->
+                    <div class="space-y-4">
+                        <!-- @MAP: filteredMessages.map(message => ( -->
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6" data-mock="true">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-10 h-10 bg-health-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-user text-white text-sm"></i>
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-3 mb-2">
+                                        <span class="text-sm font-semibold text-gray-900">Rohan Patel</span>
+                                        <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">Member</span>
+                                        <span class="text-xs text-gray-500">2025-08-01 09:15</span>
+                                    </div>
+                                    <p class="text-sm text-gray-700 mb-3">Hi Ruby — Garmin flags high intensity on rest days. Need a proper plan.</p>
+                                    <div class="flex space-x-2">
+                                        <span class="px-2 py-1 text-xs bg-blue-100 text-blue-700 rounded-full">Autonomic</span>
+                                        <span class="px-2 py-1 text-xs bg-purple-100 text-purple-700 rounded-full">Sleep</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- @END_MAP )) -->
+
+                        <!-- Empty State -->
+                        <div class="text-center py-12 bg-white rounded-xl border border-gray-200 hidden" id="empty-state">
+                            <i class="fas fa-search text-gray-400 text-3xl mb-4"></i>
+                            <h3 class="text-lg font-medium text-gray-900 mb-2">No messages found</h3>
+                            <p class="text-gray-500 mb-4">Try adjusting your filters or broadening the date range.</p>
+                            <button data-event="click:resetFilters" class="px-4 py-2 text-sm font-medium text-health-primary bg-health-primary/10 hover:bg-health-primary/20 rounded-lg transition-colors">
+                                Reset Filters
+                            </button>
+                        </div>
+                    </div>
+                    <!-- @END_COMPONENT: Timeline -->
+                </div>
+                <!-- @END_COMPONENT: TimelinePage -->
+
+                <!-- Decisions Page (Hidden) -->
+                <!-- @COMPONENT: DecisionsPage -->
+                <div id="decisions-page" class="space-y-6 hidden">
+                    <div class="flex items-center justify-between">
+                        <h1 class="text-2xl font-bold text-gray-900">Health Decisions</h1>
+                        <p class="text-sm text-gray-600">
+                            <span class="font-semibold text-gray-900" data-bind="decisions.length">8</span> decisions tracked
+                        </p>
+                    </div>
+
+                    <!-- Decision Cards -->
+                    <div class="space-y-4">
+                        <!-- @MAP: decisions.map(decision => ( -->
+                        <!-- @COMPONENT: DecisionCard -->
+                        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6" data-mock="true">
+                            <div class="flex items-start justify-between">
+                                <div class="flex-1">
+                                    <div class="flex items-center space-x-3 mb-2">
+                                        <h3 class="text-lg font-semibold text-gray-900">Start comprehensive baseline testing</h3>
+                                        <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">2025-08-01</span>
+                                    </div>
+                                    <div class="flex space-x-2 mb-4">
+                                        <span class="px-2 py-1 text-xs bg-green-100 text-green-700 rounded-full">Metabolic</span>
+                                        <span class="px-2 py-1 text-xs bg-red-100 text-red-700 rounded-full">Cardio</span>
+                                    </div>
+                                    
+                                    <!-- Explanation Section -->
+                                    <div class="bg-gray-50 rounded-lg p-4 mb-4" id="explanation-initial">
+                                        <h4 class="text-sm font-medium text-gray-700 mb-2">Quick Explanation:</h4>
+                                        <ul class="text-sm text-gray-600 space-y-1">
+                                            <li>• Dr. Warren recommended baseline assessment (M00003)</li>
+                                            <li>• Ruby scheduled phlebotomist visit (M00004)</li>
+                                            <li>• Comprehensive panel needed for health optimization</li>
+                                        </ul>
+                                    </div>
+
+                                    <!-- AI Enhanced Explanation (Hidden by default) -->
+                                    <div class="bg-blue-50 rounded-lg p-4 mb-4 hidden" id="explanation-ai">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <i class="fas fa-robot text-health-primary"></i>
+                                            <h4 class="text-sm font-medium text-health-primary">AI Analysis:</h4>
+                                        </div>
+                                        <ul class="text-sm text-gray-700 space-y-1">
+                                            <li>• Baseline testing establishes current health markers for optimization tracking</li>
+                                            <li>• Dr. Warren's recommendation aligns with preventive care protocols for cardiovascular risk</li>
+                                            <li>• Scheduled timing allows for fasting compliance and optimal sample collection</li>
+                                            <li>• Results will inform personalized intervention strategies across multiple health pillars</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col space-y-2 ml-4">
+                                    <button data-event="click:explainDecision" data-decision-id="D-001" 
+                                            class="px-3 py-1 text-xs font-medium text-health-primary bg-health-primary/10 hover:bg-health-primary/20 rounded-lg transition-colors">
+                                        <i class="fas fa-lightbulb mr-1"></i>Explain
+                                    </button>
+                                    <button data-event="click:regenerateWithAI" data-decision-id="D-001" 
+                                            class="px-3 py-1 text-xs font-medium text-gray-600 bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors hidden" id="regenerate-btn">
+                                        <i class="fas fa-robot mr-1"></i>Regenerate with AI
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- @END_COMPONENT: DecisionCard -->
+                        <!-- @END_MAP )) -->
+                    </div>
+                </div>
+                <!-- @END_COMPONENT: DecisionsPage -->
+            </main>
+
+            <!-- AI Assistant Panel (Right Sidebar) -->
+            <!-- @COMPONENT: AskAssistant -->
+            <aside id="ai-assistant" class="w-96 bg-white border-l border-gray-200 hidden lg:block transform translate-x-full transition-transform">
+                <div class="h-full flex flex-col">
+                    <!-- Header -->
+                    <div class="px-6 py-4 border-b border-gray-200">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <i class="fas fa-robot text-health-primary"></i>
+                                <h2 class="text-lg font-semibold text-gray-900">AI Assistant</h2>
+                            </div>
+                            <button data-event="click:closeAIAssistant" class="p-1 text-gray-400 hover:text-gray-600 rounded">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                        <div class="mt-2">
+                            <!-- @STATE: aiStatus: 'loading' | 'ready' | 'error' = 'loading' -->
+                            <div class="flex items-center space-x-2 text-xs">
+                                <div class="w-2 h-2 bg-yellow-400 rounded-full animate-pulse"></div>
+                                <span class="text-yellow-700">AI model loading... This may take a minute</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chat Messages -->
+                    <div class="flex-1 overflow-y-auto p-6 space-y-4">
+                        <!-- Welcome Message -->
+                        <div class="flex items-start space-x-3">
+                            <div class="w-8 h-8 bg-health-primary rounded-full flex items-center justify-center">
+                                <i class="fas fa-robot text-white text-xs"></i>
+                            </div>
+                            <div class="flex-1 bg-gray-50 rounded-lg p-3">
+                                <p class="text-sm text-gray-700">Hi! I can help you understand Rohan's health journey. Ask me questions about his progress, or use the quick actions below.</p>
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="space-y-2">
+                            <button data-event="click:quickSummary" data-period="30" 
+                                    class="w-full p-3 text-left text-sm bg-health-primary/5 hover:bg-health-primary/10 border border-health-primary/20 rounded-lg transition-colors">
+                                <i class="fas fa-calendar-alt mr-2 text-health-primary"></i>
+                                Summarize last 30 days
+                            </button>
+                            <button data-event="click:quickSummary" data-period="90" 
+                                    class="w-full p-3 text-left text-sm bg-gray-50 hover:bg-gray-100 border border-gray-200 rounded-lg transition-colors">
+                                <i class="fas fa-chart-line mr-2 text-gray-600"></i>
+                                Analyze health trends
+                            </button>
+                        </div>
+
+                        <!-- Sample Chat Messages -->
+                        <div class="space-y-4" data-mock="true">
+                            <!-- User Message -->
+                            <div class="flex items-start space-x-3 justify-end">
+                                <div class="bg-health-primary text-white rounded-lg p-3 max-w-xs">
+                                    <p class="text-sm">How is Rohan's sleep trending?</p>
+                                </div>
+                                <div class="w-8 h-8 bg-gray-300 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-user text-gray-600 text-xs"></i>
+                                </div>
+                            </div>
+
+                            <!-- AI Response -->
+                            <div class="flex items-start space-x-3">
+                                <div class="w-8 h-8 bg-health-primary rounded-full flex items-center justify-center">
+                                    <i class="fas fa-robot text-white text-xs"></i>
+                                </div>
+                                <div class="flex-1 bg-gray-50 rounded-lg p-3">
+                                    <p class="text-sm text-gray-700">Rohan's sleep has shown steady improvement. His sleep score increased from 72 to 78 over the past month. Key factors: earlier caffeine cutoff, consistent bedtime routine, and jet-lag protocols during travel.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Input Area -->
+                    <div class="p-6 border-t border-gray-200">
+                        <div class="flex space-x-2">
+                            <input type="text" placeholder="Ask about Rohan's health journey..." 
+                                   class="flex-1 px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-primary focus:border-transparent text-sm"
+                                   data-event="keypress:handleChatInput">
+                            <button data-event="click:sendChatMessage" 
+                                    class="px-4 py-2 bg-health-primary text-white rounded-lg hover:bg-health-primary-dark transition-colors">
+                                <i class="fas fa-paper-plane text-sm"></i>
+                            </button>
+                        </div>
+                        
+                        <!-- Lightweight Mode Toggle -->
+                        <div class="mt-3 flex items-center justify-between text-xs">
+                            <label class="flex items-center space-x-2 text-gray-600">
+                                <input type="checkbox" class="rounded" data-bind="useLight weightMode">
+                                <span>Use lightweight summary mode</span>
+                            </label>
+                            <span class="text-gray-500">While AI loads</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            <!-- @END_COMPONENT: AskAssistant -->
+        </div>
+    </div>
+    <!-- @END_COMPONENT: Layout -->
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-xl p-8 max-w-md mx-4">
+            <div class="text-center">
+                <div class="w-12 h-12 bg-health-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-robot text-white animate-pulse"></i>
+                </div>
+                <h3 class="text-lg font-semibold text-gray-900 mb-2">Loading AI Model</h3>
+                <p class="text-sm text-gray-600 mb-4">This may take a minute on first load...</p>
+                <div class="w-full bg-gray-200 rounded-full h-2">
+                    <div class="bg-health-primary h-2 rounded-full animate-pulse" style="width: 45%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // TODO: Implement business logic, API calls, and state management
+        (function() {
+            // Simple page navigation
+            function showPage(pageId) {
+                const pages = ['dashboard-page', 'timeline-page', 'decisions-page'];
+                pages.forEach(id => {
+                    const page = document.getElementById(id);
+                    if (page) {
+                        page.classList.toggle('hidden', id !== pageId);
+                    }
+                });
+            }
+
+            // Navigation click handlers
+            document.addEventListener('click', function(e) {
+                const target = e.target.closest('a[href^="#"]');
+                if (target) {
+                    e.preventDefault();
+                    const page = target.getAttribute('href').substring(1);
+                    showPage(page + '-page');
+                    
+                    // Update active nav state
+                    document.querySelectorAll('nav a').forEach(link => {
+                        link.classList.remove('text-health-primary', 'border-b-2', 'border-health-primary');
+                        link.classList.add('text-gray-500');
+                    });
+                    target.classList.remove('text-gray-500');
+                    target.classList.add('text-health-primary', 'border-b-2', 'border-health-primary');
+                }
+            });
+
+            // AI Assistant toggle
+            function toggleAIAssistant() {
+                const panel = document.getElementById('ai-assistant');
+                if (panel) {
+                    panel.classList.toggle('translate-x-full');
+                }
+            }
+
+            // Mock AI status simulation
+            let aiStatus = 'loading';
+            function updateAIStatus(status) {
+                aiStatus = status;
+                const indicators = document.querySelectorAll('[class*="animate-pulse"]');
+                indicators.forEach(indicator => {
+                    if (status === 'ready') {
+                        indicator.classList.remove('animate-pulse', 'bg-yellow-400');
+                        indicator.classList.add('bg-green-400');
+                        indicator.parentElement.querySelector('span').textContent = 'AI Ready';
+                        indicator.parentElement.querySelector('span').className = 'text-xs text-green-700 font-medium';
+                    }
+                });
+            }
+
+            // Simulate AI loading completion after 3 seconds
+            setTimeout(() => {
+                updateAIStatus('ready');
+            }, 3000);
+
+            // Global click handler for demo interactions
+            document.addEventListener('click', function(e) {
+                const target = e.target;
+                
+                if (target.matches('[data-event*="toggleAIAssistant"]')) {
+                    toggleAIAssistant();
+                }
+                
+                if (target.matches('[data-event*="explainDecision"]')) {
+                    // Show AI explanation
+                    const card = target.closest('.bg-white');
+                    const initialExpl = card.querySelector('#explanation-initial');
+                    const aiExpl = card.querySelector('#explanation-ai');
+                    const regenBtn = card.querySelector('#regenerate-btn');
+                    
+                    if (aiStatus === 'ready') {
+                        initialExpl.classList.add('hidden');
+                        aiExpl.classList.remove('hidden');
+                        regenBtn.classList.remove('hidden');
+                    } else {
+                        // Show loading state, then enhanced explanation
+                        target.innerHTML = '<i class="fas fa-spinner fa-spin mr-1"></i>Analyzing...';
+                        setTimeout(() => {
+                            target.innerHTML = '<i class="fas fa-lightbulb mr-1"></i>Explain';
+                            initialExpl.classList.add('hidden');
+                            aiExpl.classList.remove('hidden');
+                            regenBtn.classList.remove('hidden');
+                        }, 1500);
+                    }
+                }
+            });
+
+            // Show dashboard by default
+            showPage('dashboard-page');
+        })();
+    </script>
+</body>
+</html>

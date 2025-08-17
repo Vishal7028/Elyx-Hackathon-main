@@ -1,0 +1,193 @@
+Goal
+Create a single-patient health journey web app (Rohan Patel) that runs locally with no backend and no API keys. Include simple AI features using an in-browser LLM (via web-llm) so everything works offline after installing dependencies.
+
+Hard constraints
+
+No server/API routes (no /api/*, no Node server logic).
+
+Everything client-side.
+
+Local AI: use web-llm (MLC) to run a small chat model fully in the browser. If the model hasn’t finished loading, show a friendly “AI is loading” state and provide a “Use lightweight summary” fallback that works instantly.
+
+Build should be simple and reliable for beginners.
+
+Tech stack
+
+Vite + React + TypeScript
+
+Tailwind CSS for styles
+
+Recharts for simple line charts
+
+Zustand for filters/search/date state
+
+web-llm for in-browser LLM chat/summarize (no keys)
+
+Keep bundle small; load the model on demand (lazy) when user opens the AI panel.
+
+Project structure (single repo)
+elyx-journey/
+  index.html
+  vite.config.ts
+  tsconfig.json
+  tailwind.config.ts
+  postcss.config.js
+  package.json
+  src/
+    main.tsx
+    App.tsx
+    styles.css
+    store/filters.ts
+    lib/loadData.ts
+    lib/types.ts
+    lib/ai.ts          // web-llm wrapper + graceful fallback
+    components/
+      Layout.tsx
+      KPIRing.tsx
+      MetricCharts.tsx
+      Timeline.tsx
+      FiltersBar.tsx
+      DateRangeBar.tsx
+      DecisionCard.tsx
+      AskAssistant.tsx // chat + summarize panel (web-llm)
+    pages/
+      Dashboard.tsx
+      TimelinePage.tsx
+      DecisionsPage.tsx
+  public/
+    data/elyx_8months.json  // sample single-patient JSON
+  README.md
+
+Data (single patient)
+
+Load from public/data/elyx_8months.json.
+
+If the file is missing/invalid, show a yellow “Using sample data” banner and use an internal fallback object.
+
+Entities:
+
+messages[] with id, timestamp, sender, sender_role, message, pillar_tags[].
+
+decisions[] with id, title, date, why_message_ids[], pillar_tags[].
+
+monthly_signals[] with month, hrv_median_ms, sleep_score_avg, apoB_mg_dL.
+
+monthly_metrics[] with month, adherence_percent, planned_days, total_exercise_minutes, doctor_hours, coach_hours, tests_performed.
+
+Pages & features (simple, polished)
+
+Dashboard (default route)
+
+Header: “Elyx • Rohan Patel”
+
+Cards: Name, Residence, Latest Adherence %.
+
+MetricCharts: 3 line-series (HRV, Sleep, ApoB) via Recharts.
+
+AskAssistant side panel (toggle button): text box → AI answers questions over the dataset; also a “Summarize last 30 days” button.
+
+Timeline
+
+Search input, pillar chips, date range (accept yyyy-mm-dd or dd-mm-yyyy, To = inclusive end-of-day).
+
+“Showing N message(s)” + friendly empty state when zero.
+
+Each message: timestamp, sender(+role), text, pillar badges.
+
+Button: Summarize current filters (calls local AI).
+
+Decisions
+
+Card list of decisions with date + pillar tags.
+
+“Explain” button → gathers linked “why” messages and asks AI for a 3–5-bullet rationale. If AI is still loading, show instant lightweight explanation (string concatenation with IDs) and an optional “Regenerate with AI” when ready.
+
+Local AI (no keys, no backend)
+
+Add web-llm and implement a tiny wrapper lib/ai.ts:
+
+Lazy-load the engine on first use; show a spinner and a “This may take a minute the first time” tip.
+
+Use a small browser model (any supported tiny chat/instruct model from web-llm; pick something that loads reasonably fast—Cursor can choose an available small model).
+
+Export two functions:
+
+chat(query: string, context: string): Promise<string> — used by AskAssistant.
+
+summarize(text: string): Promise<string> — used by Timeline/Decisions.
+
+If the model isn’t ready yet or the user is offline, fallback to:
+
+Heuristic summary: top-N most relevant sentences by keyword overlap.
+
+Heuristic rationale: stitch “why” messages into 3–5 bullets.
+
+Provide a small “AI status: loading/ready/error” indicator.
+
+State (Zustand)
+
+Store keys: pillars: string[], q: string, dateFrom?: string, dateTo?: string
+
+Actions: togglePillar, setQuery, setRange, reset
+
+UI / UX
+
+Clean, roomy Tailwind layout.
+
+Components:
+
+KPIRing using CSS conic gradients for adherence %.
+
+FiltersBar: search input + reset + pillar chips.
+
+DateRangeBar: two inputs with placeholders yyyy-mm-dd or dd-mm-yyyy, buttons for All / 30d / 90d.
+
+Always show the data window bounds (min→max dates) beneath DateRangeBar.
+
+Accessible: buttons and inputs have labels/aria where relevant.
+
+Implementation notes (important)
+
+No API calls: don’t add /api routes or fetch to external services.
+
+All data loading is via fetch('/data/elyx_8months.json') (handled by Vite static server).
+
+Date parsing helper:
+
+Accept yyyy-mm-dd or dd-mm-yyyy.
+
+Treat “To” date as end-of-day (avoid off-by-one).
+
+Filtering: apply search/pillars/date before rendering.
+
+Empty states: show a warning box with suggestions (reset filters / broaden date).
+
+Types: strict TypeScript interfaces for all entities.
+
+README (must include)
+
+Run:
+
+npm install
+npm run dev
+
+
+Open http://localhost:5173 (default Vite port) or the port Vite prints.
+
+Troubleshooting:
+
+Use Ctrl/Cmd+F5 to hard refresh on first load.
+
+If model loading is slow, try lightweight mode (toggle in AskAssistant) which uses the heuristic summary.
+
+Acceptance criteria (Cursor must verify)
+
+App starts with npm run dev and renders the Dashboard with sample data without any API keys.
+
+Timeline search, chips, and date range work and show accurate counts.
+
+AskAssistant returns either (a) a real model answer once web-llm is ready, or (b) a clear lightweight fallback answer when not ready.
+
+Decisions “Explain” shows an instant heuristic rationale and can “Regenerate with AI” once the model is ready.
+
+No server routes were created.

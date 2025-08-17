@@ -1,0 +1,1773 @@
+{
+  "member_profile": {
+    "name": "Rohan Patel",
+    "dob": "1979-03-12",
+    "residence": "Singapore",
+    "chronic_condition": "Hypertension (borderline)",
+    "goals": [
+      {
+        "goal": "Reduce heart disease risk (BP, ApoB, hs-CRP under control)",
+        "target_date": "2026-12-31"
+      },
+      {
+        "goal": "Enhance cognitive focus and stress resilience",
+        "target_date": "2026-06-30"
+      },
+      {
+        "goal": "Annual full-body screenings",
+        "start": "2025-11-01"
+      }
+    ]
+  },
+  "period_start": "2025-08-01T00:00:00+08:00",
+  "period_end": "2026-03-31T23:59:59+08:00",
+  "travel_windows": [
+    {
+      "start": "2025-08-01T00:00:00+08:00",
+      "end": "2025-08-07T00:00:00+08:00",
+      "city": "London, UK"
+    },
+    {
+      "start": "2025-08-29T00:00:00+08:00",
+      "end": "2025-09-04T00:00:00+08:00",
+      "city": "New York, USA"
+    },
+    {
+      "start": "2025-09-26T00:00:00+08:00",
+      "end": "2025-10-02T00:00:00+08:00",
+      "city": "Seoul, South Korea"
+    },
+    {
+      "start": "2025-10-24T00:00:00+08:00",
+      "end": "2025-10-30T00:00:00+08:00",
+      "city": "Jakarta, Indonesia"
+    },
+    {
+      "start": "2025-11-21T00:00:00+08:00",
+      "end": "2025-11-27T00:00:00+08:00",
+      "city": "London, UK"
+    },
+    {
+      "start": "2025-12-19T00:00:00+08:00",
+      "end": "2025-12-25T00:00:00+08:00",
+      "city": "New York, USA"
+    },
+    {
+      "start": "2026-01-16T00:00:00+08:00",
+      "end": "2026-01-22T00:00:00+08:00",
+      "city": "Seoul, South Korea"
+    },
+    {
+      "start": "2026-02-13T00:00:00+08:00",
+      "end": "2026-02-19T00:00:00+08:00",
+      "city": "Jakarta, Indonesia"
+    },
+    {
+      "start": "2026-03-13T00:00:00+08:00",
+      "end": "2026-03-19T00:00:00+08:00",
+      "city": "London, UK"
+    }
+  ],
+  "messages": [
+    {
+      "id": "M00001",
+      "timestamp": "2025-08-01T09:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Hi Ruby — Garmin flags high intensity on rest days. Need a proper plan.",
+      "pillar_tags": [
+        "Autonomic",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00002",
+      "timestamp": "2025-08-01T09:38:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Welcome! Confirm data sharing from Garmin + kickoff call tomorrow morning?",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00003",
+      "timestamp": "2025-08-01T10:05:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Dr. Warren",
+      "sender_role": "Medical Strategist",
+      "message": "Start with comprehensive baseline panel and physical.",
+      "pillar_tags": [
+        "Metabolic",
+        "Cardio"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00004",
+      "timestamp": "2025-08-01T10:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Phlebotomist Monday 9 AM. 12-hour fast. Added to calendar.",
+      "pillar_tags": [],
+      "related_decisions": [
+        "D-001"
+      ],
+      "member_initiated": false
+    },
+    {
+      "id": "M00005",
+      "timestamp": "2025-08-01T11:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Week 1: Zone 2 walks 20 min, 5 days. No intervals yet.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00006",
+      "timestamp": "2025-08-03T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Shift caffeine cutoff to before 1 PM to improve sleep.",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00007",
+      "timestamp": "2025-08-06T08:55:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Reminder: Fast from 9 PM for tomorrow’s blood draw.",
+      "pillar_tags": [],
+      "related_decisions": [
+        "D-001"
+      ],
+      "member_initiated": false
+    },
+    {
+      "id": "M00008",
+      "timestamp": "2025-08-07T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Phlebotomist is at reception.",
+      "pillar_tags": [],
+      "related_decisions": [
+        "D-001"
+      ],
+      "member_initiated": false
+    },
+    {
+      "id": "M00009",
+      "timestamp": "2025-08-05T07:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "London trip penciled next week. Adding jet-lag protocol.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00010",
+      "timestamp": "2025-08-05T07:20:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Jet-lag protocol: meal-timing shift, AM light, 15-min walk after landing.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00011",
+      "timestamp": "2025-08-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00012",
+      "timestamp": "2025-08-06T15:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Reminder: 12-hour fast for diagnostics tomorrow. Water is fine.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00013",
+      "timestamp": "2025-08-07T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Phlebotomist at your location now for full panel.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00014",
+      "timestamp": "2025-08-07T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in London, UK. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00015",
+      "timestamp": "2025-08-07T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00016",
+      "timestamp": "2025-08-07T20:20:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "HRV dipped. Should I skip today’s workout?",
+      "pillar_tags": [
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00017",
+      "timestamp": "2025-08-15T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 25 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00018",
+      "timestamp": "2025-08-25T16:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00019",
+      "timestamp": "2025-08-29T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 30 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00020",
+      "timestamp": "2025-09-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00021",
+      "timestamp": "2025-09-02T07:35:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Morning workouts scheduled before 8 AM per preference.",
+      "pillar_tags": [
+        "Logistics"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00022",
+      "timestamp": "2025-09-09T17:40:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Travel day today—how to manage meals?",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00023",
+      "timestamp": "2025-09-12T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 35 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00024",
+      "timestamp": "2025-09-15T18:20:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "HRV dipped. Should I skip today’s workout?",
+      "pillar_tags": [
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00025",
+      "timestamp": "2025-09-17T20:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Read about magnesium threonate for sleep. Worth trying?",
+      "pillar_tags": [
+        "Sleep",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00026",
+      "timestamp": "2025-09-26T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 40 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00027",
+      "timestamp": "2025-09-28T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in Seoul, South Korea. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00028",
+      "timestamp": "2025-09-28T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00029",
+      "timestamp": "2025-10-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00030",
+      "timestamp": "2025-10-29T15:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Reminder: 12-hour fast for diagnostics tomorrow. Water is fine.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00031",
+      "timestamp": "2025-10-30T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Phlebotomist at your location now for full panel.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00032",
+      "timestamp": "2025-10-04T14:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Aim to finish dinner 3+ hours before bed.",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00033",
+      "timestamp": "2025-10-07T08:35:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Aim to finish dinner 3+ hours before bed.",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00034",
+      "timestamp": "2025-10-10T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00035",
+      "timestamp": "2025-10-20T10:55:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rachel",
+      "sender_role": "Physiotherapist",
+      "message": "2-minute spinal decompression now will help.",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00036",
+      "timestamp": "2025-10-24T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00037",
+      "timestamp": "2025-10-28T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in Jakarta, Indonesia. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00038",
+      "timestamp": "2025-10-28T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00039",
+      "timestamp": "2025-11-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00040",
+      "timestamp": "2025-11-07T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00041",
+      "timestamp": "2025-11-10T09:40:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Travel day today—how to manage meals?",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00042",
+      "timestamp": "2025-11-14T13:35:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00043",
+      "timestamp": "2025-11-21T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00044",
+      "timestamp": "2025-11-21T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in London, UK. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00045",
+      "timestamp": "2025-11-21T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00046",
+      "timestamp": "2025-11-26T13:40:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Lower back tight. Quick mobility suggestion?",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00047",
+      "timestamp": "2025-12-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00048",
+      "timestamp": "2025-12-05T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00049",
+      "timestamp": "2025-12-06T17:20:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Lower back tight. Quick mobility suggestion?",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00050",
+      "timestamp": "2025-12-13T17:50:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Travel day today—how to manage meals?",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00051",
+      "timestamp": "2025-12-14T11:55:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Morning workouts scheduled before 8 AM per preference.",
+      "pillar_tags": [
+        "Logistics"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00052",
+      "timestamp": "2025-12-17T12:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Travel day today—how to manage meals?",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00053",
+      "timestamp": "2025-12-19T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00054",
+      "timestamp": "2025-12-21T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in New York, USA. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00055",
+      "timestamp": "2025-12-21T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00056",
+      "timestamp": "2025-12-25T20:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Missed session logged. Add 10-min walk tomorrow and keep intensity low.",
+      "pillar_tags": [
+        "Program",
+        "Cardio"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00057",
+      "timestamp": "2026-01-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00058",
+      "timestamp": "2026-01-27T15:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Reminder: 12-hour fast for diagnostics tomorrow. Water is fine.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00059",
+      "timestamp": "2026-01-28T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Phlebotomist at your location now for full panel.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00060",
+      "timestamp": "2026-01-02T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00061",
+      "timestamp": "2026-01-04T16:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Aim to finish dinner 3+ hours before bed.",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00062",
+      "timestamp": "2026-01-16T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00063",
+      "timestamp": "2026-01-16T17:05:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rachel",
+      "sender_role": "Physiotherapist",
+      "message": "2-minute spinal decompression now will help.",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00064",
+      "timestamp": "2026-01-17T16:25:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rachel",
+      "sender_role": "Physiotherapist",
+      "message": "2-minute spinal decompression now will help.",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00065",
+      "timestamp": "2026-01-20T08:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Read about magnesium threonate for sleep. Worth trying?",
+      "pillar_tags": [
+        "Sleep",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00066",
+      "timestamp": "2026-01-21T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in Seoul, South Korea. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00067",
+      "timestamp": "2026-01-21T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00068",
+      "timestamp": "2026-01-21T08:55:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00069",
+      "timestamp": "2026-01-23T11:35:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00070",
+      "timestamp": "2026-01-25T17:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Travel day today—how to manage meals?",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00071",
+      "timestamp": "2026-01-25T10:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rachel",
+      "sender_role": "Physiotherapist",
+      "message": "2-minute spinal decompression now will help.",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00072",
+      "timestamp": "2026-01-30T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00073",
+      "timestamp": "2026-01-31T15:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00074",
+      "timestamp": "2026-02-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00075",
+      "timestamp": "2026-02-02T14:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Morning workouts scheduled before 8 AM per preference.",
+      "pillar_tags": [
+        "Logistics"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00076",
+      "timestamp": "2026-02-05T09:50:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Read about magnesium threonate for sleep. Worth trying?",
+      "pillar_tags": [
+        "Sleep",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00077",
+      "timestamp": "2026-02-07T19:25:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00078",
+      "timestamp": "2026-02-11T13:20:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "HRV dipped. Should I skip today’s workout?",
+      "pillar_tags": [
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00079",
+      "timestamp": "2026-02-13T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00080",
+      "timestamp": "2026-02-14T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in Jakarta, Indonesia. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00081",
+      "timestamp": "2026-02-14T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00082",
+      "timestamp": "2026-02-27T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00083",
+      "timestamp": "2026-02-28T17:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Ruby",
+      "sender_role": "Concierge",
+      "message": "Morning workouts scheduled before 8 AM per preference.",
+      "pillar_tags": [
+        "Logistics"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00084",
+      "timestamp": "2026-03-01T09:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Neel",
+      "sender_role": "Concierge Lead",
+      "message": "Monthly kickoff: stabilize autonomic load, improve sleep, and lower ApoB/hs-CRP via nutrition + Zone 2.",
+      "pillar_tags": [],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00085",
+      "timestamp": "2026-03-01T17:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Rohan Patel",
+      "sender_role": "Member",
+      "message": "Lower back tight. Quick mobility suggestion?",
+      "pillar_tags": [
+        "Movement"
+      ],
+      "related_decisions": [],
+      "member_initiated": true
+    },
+    {
+      "id": "M00086",
+      "timestamp": "2026-03-13T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00087",
+      "timestamp": "2026-03-14T07:10:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Travel week ongoing in London, UK. Keep AM light, walk after landing, avoid late dinners.",
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00088",
+      "timestamp": "2026-03-14T07:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Sending hotel menu cheatsheet (Mediterranean emphasis + omega-3).",
+      "pillar_tags": [
+        "Nutrition"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00089",
+      "timestamp": "2026-03-17T17:35:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Carla",
+      "sender_role": "Nutritionist",
+      "message": "Aim to finish dinner 3+ hours before bed.",
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00090",
+      "timestamp": "2026-03-24T20:00:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Missed session logged. Add 10-min walk tomorrow and keep intensity low.",
+      "pillar_tags": [
+        "Program",
+        "Cardio"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00091",
+      "timestamp": "2026-03-27T07:45:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Fortnight update: Zone 2 now 45 min, 5 days/wk. Intervals after Week 4.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    },
+    {
+      "id": "M00092",
+      "timestamp": "2026-03-28T15:15:00+08:00",
+      "channel": "WhatsApp",
+      "sender": "Advik",
+      "sender_role": "Performance Scientist",
+      "message": "Keep it easy Zone 2 only; no sprints today.",
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ],
+      "related_decisions": [],
+      "member_initiated": false
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D-001",
+      "title": "Order baseline diagnostic panel + physical",
+      "date": "2025-08-01",
+      "why_message_ids": [
+        "M00003"
+      ],
+      "pillar_tags": [
+        "Metabolic",
+        "Cardio",
+        "Autonomic"
+      ]
+    },
+    {
+      "id": "D-002",
+      "title": "Issue Week 1 exercise (Zone 2: 20m x5)",
+      "date": "2025-08-01",
+      "why_message_ids": [
+        "M00005"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic"
+      ]
+    },
+    {
+      "id": "D-003",
+      "title": "Caffeine cutoff < 13:00",
+      "date": "2025-08-03",
+      "why_message_ids": [
+        "M00006"
+      ],
+      "pillar_tags": [
+        "Nutrition",
+        "Sleep"
+      ]
+    },
+    {
+      "id": "D-004",
+      "title": "Jet-lag protocol enabled (London)",
+      "date": "2025-08-05",
+      "why_message_ids": [
+        "M00010"
+      ],
+      "pillar_tags": [
+        "Sleep",
+        "Autonomic",
+        "Nutrition"
+      ]
+    },
+    {
+      "id": "D-005",
+      "title": "Quarterly diagnostic panel (advanced lipids, OGTT+insulin, hs-CRP, thyroid, cortisol)",
+      "date": "2025-08-07",
+      "why_message_ids": [
+        "M00012",
+        "M00013"
+      ],
+      "pillar_tags": [
+        "Metabolic",
+        "Cardio",
+        "Inflammation"
+      ]
+    },
+    {
+      "id": "D-006",
+      "title": "Exercise progression to 25m x5",
+      "date": "2025-08-15",
+      "why_message_ids": [
+        "M00017"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-007",
+      "title": "Exercise progression to 30m x5",
+      "date": "2025-08-29",
+      "why_message_ids": [
+        "M00019"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-008",
+      "title": "Exercise progression to 35m x5",
+      "date": "2025-09-12",
+      "why_message_ids": [
+        "M00023"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-009",
+      "title": "Exercise progression to 40m x5",
+      "date": "2025-09-26",
+      "why_message_ids": [
+        "M00026"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-010",
+      "title": "Quarterly diagnostic panel (advanced lipids, OGTT+insulin, hs-CRP, thyroid, cortisol)",
+      "date": "2025-10-30",
+      "why_message_ids": [
+        "M00030",
+        "M00031"
+      ],
+      "pillar_tags": [
+        "Metabolic",
+        "Cardio",
+        "Inflammation"
+      ]
+    },
+    {
+      "id": "D-011",
+      "title": "Exercise progression to 45m x5",
+      "date": "2025-10-10",
+      "why_message_ids": [
+        "M00034"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-012",
+      "title": "Exercise progression to 45m x5",
+      "date": "2025-10-24",
+      "why_message_ids": [
+        "M00036"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-013",
+      "title": "Exercise progression to 45m x5",
+      "date": "2025-11-07",
+      "why_message_ids": [
+        "M00040"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-014",
+      "title": "Exercise progression to 45m x5",
+      "date": "2025-11-21",
+      "why_message_ids": [
+        "M00043"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-015",
+      "title": "Exercise progression to 45m x5",
+      "date": "2025-12-05",
+      "why_message_ids": [
+        "M00048"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-016",
+      "title": "Exercise progression to 45m x5",
+      "date": "2025-12-19",
+      "why_message_ids": [
+        "M00053"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-017",
+      "title": "Adaptive recovery after missed session",
+      "date": "2025-12-25",
+      "why_message_ids": [
+        "M00056"
+      ],
+      "pillar_tags": [
+        "Program",
+        "Cardio",
+        "Autonomic"
+      ]
+    },
+    {
+      "id": "D-018",
+      "title": "Quarterly diagnostic panel (advanced lipids, OGTT+insulin, hs-CRP, thyroid, cortisol)",
+      "date": "2026-01-28",
+      "why_message_ids": [
+        "M00058",
+        "M00059"
+      ],
+      "pillar_tags": [
+        "Metabolic",
+        "Cardio",
+        "Inflammation"
+      ]
+    },
+    {
+      "id": "D-019",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-01-02",
+      "why_message_ids": [
+        "M00060"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-020",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-01-16",
+      "why_message_ids": [
+        "M00062"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-021",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-01-30",
+      "why_message_ids": [
+        "M00072"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-022",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-02-13",
+      "why_message_ids": [
+        "M00079"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-023",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-02-27",
+      "why_message_ids": [
+        "M00082"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-024",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-03-13",
+      "why_message_ids": [
+        "M00086"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    },
+    {
+      "id": "D-025",
+      "title": "Adaptive recovery after missed session",
+      "date": "2026-03-24",
+      "why_message_ids": [
+        "M00090"
+      ],
+      "pillar_tags": [
+        "Program",
+        "Cardio",
+        "Autonomic"
+      ]
+    },
+    {
+      "id": "D-026",
+      "title": "Exercise progression to 45m x5",
+      "date": "2026-03-27",
+      "why_message_ids": [
+        "M00091"
+      ],
+      "pillar_tags": [
+        "Cardio",
+        "Autonomic",
+        "Progression"
+      ]
+    }
+  ],
+  "monthly_metrics": [
+    {
+      "month": "2025-08",
+      "adherence_percent": 64.5,
+      "planned_days": 21,
+      "total_exercise_minutes": 320,
+      "doctor_hours": 9.24,
+      "coach_hours": 17.74,
+      "tests_performed": 1
+    },
+    {
+      "month": "2025-09",
+      "adherence_percent": 66.7,
+      "planned_days": 22,
+      "total_exercise_minutes": 530,
+      "doctor_hours": 8.55,
+      "coach_hours": 16.08,
+      "tests_performed": 0
+    },
+    {
+      "month": "2025-10",
+      "adherence_percent": 51.6,
+      "planned_days": 23,
+      "total_exercise_minutes": 510,
+      "doctor_hours": 8.34,
+      "coach_hours": 15.29,
+      "tests_performed": 1
+    },
+    {
+      "month": "2025-11",
+      "adherence_percent": 56.7,
+      "planned_days": 20,
+      "total_exercise_minutes": 540,
+      "doctor_hours": 9.09,
+      "coach_hours": 12.57,
+      "tests_performed": 0
+    },
+    {
+      "month": "2025-12",
+      "adherence_percent": 48.4,
+      "planned_days": 23,
+      "total_exercise_minutes": 495,
+      "doctor_hours": 9.42,
+      "coach_hours": 17.81,
+      "tests_performed": 0
+    },
+    {
+      "month": "2026-01",
+      "adherence_percent": 41.9,
+      "planned_days": 22,
+      "total_exercise_minutes": 540,
+      "doctor_hours": 9.81,
+      "coach_hours": 15.48,
+      "tests_performed": 1
+    },
+    {
+      "month": "2026-02",
+      "adherence_percent": 42.9,
+      "planned_days": 20,
+      "total_exercise_minutes": 360,
+      "doctor_hours": 7.35,
+      "coach_hours": 13.21,
+      "tests_performed": 0
+    },
+    {
+      "month": "2026-03",
+      "adherence_percent": 71.0,
+      "planned_days": 22,
+      "total_exercise_minutes": 630,
+      "doctor_hours": 9.34,
+      "coach_hours": 15.72,
+      "tests_performed": 0
+    }
+  ],
+  "monthly_signals": [
+    {
+      "month": "2025-08",
+      "hrv_median_ms": 44,
+      "sleep_score_avg": 64,
+      "apoB_mg_dL": 92
+    },
+    {
+      "month": "2025-09",
+      "hrv_median_ms": 41,
+      "sleep_score_avg": 69,
+      "apoB_mg_dL": 90
+    },
+    {
+      "month": "2025-10",
+      "hrv_median_ms": 38,
+      "sleep_score_avg": 64,
+      "apoB_mg_dL": 86
+    },
+    {
+      "month": "2025-11",
+      "hrv_median_ms": 36,
+      "sleep_score_avg": 66,
+      "apoB_mg_dL": 87
+    },
+    {
+      "month": "2025-12",
+      "hrv_median_ms": 33,
+      "sleep_score_avg": 71,
+      "apoB_mg_dL": 88
+    },
+    {
+      "month": "2026-01",
+      "hrv_median_ms": 34,
+      "sleep_score_avg": 74,
+      "apoB_mg_dL": 88
+    },
+    {
+      "month": "2026-02",
+      "hrv_median_ms": 34,
+      "sleep_score_avg": 73,
+      "apoB_mg_dL": 86
+    },
+    {
+      "month": "2026-03",
+      "hrv_median_ms": 37,
+      "sleep_score_avg": 78,
+      "apoB_mg_dL": 83
+    }
+  ],
+  "notes": {
+    "timezone": "Asia/Singapore (UTC+08:00)",
+    "conversation_style": "WhatsApp-style, concise, role-specific voice",
+    "constraints_modeled": [
+      "Diagnostics every ~3 months (Month 1 baseline, Month 4, Month 7)",
+      "Member-initiated queries approx ≤5/week",
+      "Exercise progressed biweekly",
+      "Travel 1 week every 4 weeks",
+      "Adherence ~50%"
+    ]
+  }
+}

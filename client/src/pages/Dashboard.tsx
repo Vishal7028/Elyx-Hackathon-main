@@ -2,10 +2,12 @@ import { User, MapPin, TrendingUp } from 'lucide-react';
 import { MetricCharts } from '../components/MetricCharts';
 import { TimelineMessage } from '../components/TimelineMessage';
 import { useHealthData } from '../hooks/useHealthData';
+import { useHealthStore } from '../store/healthStore';
 import { calculateAge } from '../utils/dateUtils';
 
 export function Dashboard() {
   const { memberProfile, healthMetrics, messages, isLoading } = useHealthData();
+  const { latestAdherence } = useHealthStore();
   
   if (isLoading) {
     return (
@@ -37,7 +39,7 @@ export function Dashboard() {
   }
   
   const age = calculateAge(memberProfile.dob);
-  const adherencePercent = 87; // Mock adherence data
+  const adherencePercent = Math.round(latestAdherence);
   const recentMessages = messages.slice(-5);
   
   return (

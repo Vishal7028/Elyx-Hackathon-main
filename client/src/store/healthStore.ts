@@ -51,6 +51,7 @@ export const useHealthStore = create<HealthStore>((set, get) => ({
   travelWindows: [],
   healthMetrics: mockHealthMetrics,
   decisions: [],
+  latestAdherence: 87,
   
   // UI State
   currentPage: 'dashboard',
@@ -110,35 +111,32 @@ export const useHealthStore = create<HealthStore>((set, get) => ({
   loadHealthData: async () => {
     set({ isLoading: true, error: null });
     try {
-      // Try to load from the attached JSON file
-      let healthData;
-      try {
-        const response = await fetch('/attached_assets/elyx_8months_1755428203181.json');
-        if (response.ok) {
-          healthData = await response.json();
-        }
-      } catch (e) {
-        console.warn('Could not load attached health data, using fallback');
+      // Load from the JSON file in public/data directory
+      const response = await fetch('/data/elyx_8months.json');
+      if (!response.ok) {
+        throw new Error(`Failed to load health data: ${response.status}`);
       }
       
-      // If no data loaded, use empty state
-      if (!healthData) {
-        set({
-          isLoading: false,
-          error: 'No health data available',
-          filteredMessages: [],
-        });
-        return;
-      }
+      const healthData = await response.json();
       
       // Extract decisions from messages
       const decisions = extractDecisions(healthData.messages || []);
+      
+      // Convert monthly signals to health metrics
+      const realHealthMetrics = convertSignalsToMetrics(healthData.monthly_signals || []);
+      
+      // Get latest adherence from monthly metrics
+      const monthlyMetrics = healthData.monthly_metrics || [];
+      const latestMetrics = monthlyMetrics.length > 0 ? 
+        monthlyMetrics[monthlyMetrics.length - 1] : null;
       
       set({
         memberProfile: healthData.member_profile,
         messages: healthData.messages || [],
         travelWindows: healthData.travel_windows || [],
         decisions,
+        healthMetrics: realHealthMetrics,
+        latestAdherence: latestMetrics?.adherence_percent || 87,
         filteredMessages: healthData.messages || [],
         isLoading: false,
       });
@@ -277,4 +275,52 @@ function inferDecisionTitle(message: Message): string {
   }
   
   return `Health decision from ${message.sender}`;
+}
+
+function convertSignalsToMetrics(monthlySignals: any[]): HealthMetrics {
+  if (!monthlySignals || monthlySignals.length === 0) {
+    return mockHealthMetrics; // Fallback to mock data if no signals
+  }
+
+  // Sort by month to get chronological order
+  const sortedSignals = [...monthlySignals].sort((a, b) => a.month.localeCompare(b.month));
+  
+  // Get the latest values
+  const latest = sortedSignals[sortedSignals.length - 1];
+  const earliest = sortedSignals[0];
+  
+  // Calculate trends (percentage change from earliest to latest)
+  const hrvTrend = earliest.hrv_median_ms ? 
+    ((latest.hrv_median_ms - earliest.hrv_median_ms) / earliest.hrv_median_ms * 100) : 0;
+  const sleepTrend = earliest.sleep_score_avg ? 
+    ((latest.sleep_score_avg - earliest.sleep_score_avg) / earliest.sleep_score_avg * 100) : 0;
+  const apoBTrend = earliest.apoB_mg_dL ? 
+    ((latest.apoB_mg_dL - earliest.apoB_mg_dL) / earliest.apoB_mg_dL * 100) : 0;
+  
+  return {
+    hrv: {
+      current: latest.hrv_median_ms,
+      trend: Math.round(hrvTrend * 10) / 10, // Round to 1 decimal
+      data: sortedSignals.map(signal => ({
+        date: signal.month,
+        value: signal.hrv_median_ms,
+      })),
+    },
+    sleep: {
+      current: latest.sleep_score_avg,
+      trend: Math.round(sleepTrend * 10) / 10,
+      data: sortedSignals.map(signal => ({
+        date: signal.month,
+        value: signal.sleep_score_avg,
+      })),
+    },
+    apoB: {
+      current: latest.apoB_mg_dL,
+      trend: Math.round(apoBTrend * 10) / 10,
+      data: sortedSignals.map(signal => ({
+        date: signal.month,
+        value: signal.apoB_mg_dL,
+      })),
+    },
+  };
 }

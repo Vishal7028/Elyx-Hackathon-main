@@ -31,17 +31,43 @@ export const messageSchema = z.object({
   member_initiated: z.boolean(),
 });
 
+export const monthlySignalsSchema = z.object({
+  month: z.string(),
+  hrv_median_ms: z.number(),
+  sleep_score_avg: z.number(),
+  apoB_mg_dL: z.number(),
+});
+
+export const monthlyMetricsSchema = z.object({
+  month: z.string(),
+  adherence_percent: z.number(),
+  planned_days: z.number(),
+  total_exercise_minutes: z.number(),
+  doctor_hours: z.number(),
+  coach_hours: z.number(),
+  tests_performed: z.number(),
+});
+
 export const healthJourneySchema = z.object({
   member_profile: memberProfileSchema,
   period_start: z.string(),
   period_end: z.string(),
   travel_windows: z.array(travelWindowSchema),
   messages: z.array(messageSchema),
+  monthly_signals: z.array(monthlySignalsSchema),
+  monthly_metrics: z.array(monthlyMetricsSchema),
+  notes: z.object({
+    timezone: z.string(),
+    conversation_style: z.string(),
+    constraints_modeled: z.array(z.string()),
+  }).optional(),
 });
 
 export type MemberProfile = z.infer<typeof memberProfileSchema>;
 export type TravelWindow = z.infer<typeof travelWindowSchema>;
 export type Message = z.infer<typeof messageSchema>;
+export type MonthlySignals = z.infer<typeof monthlySignalsSchema>;
+export type MonthlyMetrics = z.infer<typeof monthlyMetricsSchema>;
 export type HealthJourney = z.infer<typeof healthJourneySchema>;
 
 // Additional types for the app

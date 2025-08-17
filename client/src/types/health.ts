@@ -46,6 +46,7 @@ export interface HealthStore {
   travelWindows: TravelWindow[];
   healthMetrics: HealthMetrics;
   decisions: HealthDecision[];
+  latestAdherence: number;
   
   // UI State
   currentPage: 'dashboard' | 'timeline' | 'decisions';
